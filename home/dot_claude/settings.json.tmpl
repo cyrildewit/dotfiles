@@ -6,9 +6,25 @@
   "autoMemoryEnabled": false,
   "skipWorkflowUsageWarning": true,
   "cleanupPeriodDays": 365,
+  "extraKnownMarketplaces": {
+    "tokeneconomizer": {
+      "source": {
+        "source": "github",
+        "repo": "microsoft/TokenEconomizer"
+      }
+    },
+    "caldo-skills": {
+      "source": {
+        "source": "github",
+        "repo": "caldoai/skills"
+      }
+    }
+  },
   "enabledPlugins": {
     "skill-creator@claude-plugins-official": true,
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "tokeneconomizer@tokeneconomizer": true,
+    "prune-tests@caldo-skills": true
   },
   "env": {
     "DISABLE_TELEMETRY": "1",
