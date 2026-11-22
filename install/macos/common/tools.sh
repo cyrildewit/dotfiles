@@ -20,6 +20,7 @@ readonly FORMULAE=(
     herdr
     htop
     lazygit
+    python
     zsh-autosuggestions
 )
 
