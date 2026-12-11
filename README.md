@@ -71,13 +71,9 @@ that it works there.
 | `dependencies.ps1` | `1password-cli`, `chezmoi`, `gh`, `git`, `gitleaks`                   |    ✓     |  ✓   |
 | `tools.ps1`        | `claude-code`, `eza`, `glow`, `herdr`, `lazygit`, `nodejs-lts`, `vim` |    ✓     |  ✓   |
 | `npm-tools.ps1`    | `@colbymchenry/codegraph`, `ccusage`, through npm                     |    ✓     |  ✓   |
-| `t3-cli.ps1`       | `t3`, through T3's installer                                          |    ✓     |  ✓   |
-| `applications.ps1` | `brave`, `bruno`, `claude`, `jetbrains-toolbox`, `t3code`, `vscode`   |    ✓     |  ✓   |
+| `applications.ps1` | `brave`, `bruno`, `claude`, `jetbrains-toolbox`, `vscode`             |    ✓     |  ✓   |
 | `onepassword.ps1`  | `AgileBits.1Password`, through winget                                 |    ✓     |  ✓   |
 | `fonts.ps1`        | `JetBrainsMono-NF`, `JetBrainsMono-NF-Mono`, `JetBrainsMono-NF-Propo` |    ✓     |  ✓   |
-
-`t3-cli.ps1` also adds `%USERPROFILE%\.local\bin`, where the T3 Code CLI
-lands, to the user `PATH`.
 
 `applications.ps1` cannot skip an application that was installed by hand, since
 Windows has no equivalent of `/Applications` to check: an installer can land in
